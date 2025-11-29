@@ -1,0 +1,38 @@
+package com.example.shopapp.enum
+
+enum class ErrorCodes(val code: Int) {
+    CATEGORY_NOT_FOUND(201),
+    PRODUCT_NOT_FOUND(202),
+    USER_NOT_FOUND(203),
+    ORDER_NOT_FOUND(204),
+    INSUFFICIENT_STOCK(205),
+    INVALID_ORDER_STATUS(206),
+    CANNOT_CANCEL_ORDER(207),
+    USER_ALREADY_EXISTS(208),
+    INVALID_QUANTITY(209),
+    EMPTY_ORDER_ITEMS(210),
+    INVALID_USER_DATA(211),
+    INVALID_CATEGORY_DATA(212),
+    INVALID_PRODUCT_DATA(213),
+    INVALID_ORDER_DATE_RANGE(214),
+    INVALID_PAYMENT_METHOD(215)
+}
+
+enum class OrderStatus {
+    PENDING,
+    DELIVERED,
+    FINISHED,
+    CANCELLED
+}
+
+enum class PaymentStatus {
+    SUCCEED,
+    FAILED
+}
+
+enum class PaymentMethod {
+    UZCARD,
+    HUMO,
+    PAYME,
+    CASH
+}
